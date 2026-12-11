@@ -121,7 +121,7 @@
   const cmds = [
     ['Impact', '#impact', 'section'], ['Experience', '#work', 'section'], ['Projects', '#projects', 'section'],
     ['Stack and education', '#skills', 'section'], ['Contact', '#contact', 'section'],
-    ['Download resume', 'jinwoo_choi_resume.pdf', 'pdf'], ['GitHub', 'https://github.com/jinwoo1015', 'link'],
+    ['Download resume', 'jinwoo_choi_resume.pdf', 'pdf'], ['F1 Pit Wall live demo', 'https://jinwoo1015.github.io/f1-pit-wall/', 'link'], ['GitHub', 'https://github.com/jinwoo1015', 'link'],
     ['LinkedIn', 'https://linkedin.com/in/jinwoochoi1015', 'link'], ['Email Jinwoo', 'mailto:jinwooc@uchicago.edu', 'email'],
   ];
   let sel = 0;

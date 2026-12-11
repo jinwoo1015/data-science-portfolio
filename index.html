@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,8 +71,8 @@
 
     <div class="marquee" aria-hidden="true">
       <div class="track">
-        <span>Python</span><span>SQL</span><span>XGBoost</span><span>YOLOv8</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-Learn</span><span>Streamlit</span><span>Plotly</span><span>Pandas</span><span>AWS</span><span>Tableau</span>
-        <span>Python</span><span>SQL</span><span>XGBoost</span><span>YOLOv8</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-Learn</span><span>Streamlit</span><span>Plotly</span><span>Pandas</span><span>AWS</span><span>Tableau</span>
+        <span>Python</span><span>SQL</span><span>XGBoost</span><span>YOLOv8</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-Learn</span><span>Streamlit</span><span>Plotly</span><span>Pandas</span><span>AWS</span><span>Docker</span><span>FastAPI</span><span>React</span><span>Tableau</span>
+        <span>Python</span><span>SQL</span><span>XGBoost</span><span>YOLOv8</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-Learn</span><span>Streamlit</span><span>Plotly</span><span>Pandas</span><span>AWS</span><span>Docker</span><span>FastAPI</span><span>React</span><span>Tableau</span>
       </div>
     </div>
 
@@ -173,6 +173,17 @@
       </header>
 
       <div class="cards">
+        <article class="card wide spot reveal">
+          <p class="tag">Cloud data engineering · Team of 4</p>
+          <h3>F1 Pit Wall: race strategy on an AWS data pipeline</h3>
+          <p>A Formula 1 dashboard built on a weekly AWS pipeline covering 93 races from 2023 to 2026. Every Monday an EventBridge rule starts a Docker container on ECS Fargate that pulls the latest race, lands the raw data in S3, rebuilds the warehouse in RDS (MySQL), retrains the models and publishes what the FastAPI and React app reads. The dashboard predicts podium chances, finds the best pit-stop plan for each circuit and replays every race lap by lap. On held-out 2026 races, the walk-forward podium model beats the starting-grid baseline by 16.5% in log loss.</p>
+          <ul class="chips"><li>AWS S3</li><li>ECS Fargate</li><li>EventBridge</li><li>RDS MySQL</li><li>Docker</li><li>LightGBM</li><li>FastAPI</li><li>React</li><li>TypeScript</li></ul>
+          <div class="links">
+            <a class="more" href="https://jinwoo1015.github.io/f1-pit-wall/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">&rarr;</span></a>
+            <a class="more" href="https://github.com/jinwoo1015/f1-pit-wall" target="_blank" rel="noopener">View repository <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+
         <article class="card spot reveal">
           <p class="tag">Presented at SUnMaRC</p>
           <h3>College Football Retention Churn Analysis</h3>
@@ -191,8 +202,8 @@
 
         <article class="card wide spot reveal">
           <p class="tag">More analysis</p>
-          <h3>Sprinting, trading and player performance</h3>
-          <p>High intensity sprinting regression analysis. Automated trade analysis and visualization of stock market data with Random Forest. Player performance prediction with machine learning for the NFL, NBA, MLB and European soccer, built as separate projects.</p>
+          <h3>Injury risk, sprinting, trading and player performance</h3>
+          <p>A linear modeling approach to hamstring injury risk in college football. High intensity sprinting regression analysis. Automated trade analysis and visualization of stock market data with Random Forest. Player performance prediction with machine learning for the NFL, NBA, MLB and European soccer, built as separate projects.</p>
           <a class="more" href="https://github.com/jinwoo1015?tab=repositories" target="_blank" rel="noopener">Browse all repositories <span aria-hidden="true">&rarr;</span></a>
         </article>
       </div>
@@ -207,7 +218,7 @@
       <div class="skills">
         <div class="group reveal">
           <h3>Cloud and data engineering</h3>
-          <ul class="chips"><li>AWS Data Services</li><li>ETL Pipeline Design</li><li>Workflow Orchestration</li><li>Big Data Processing</li></ul>
+          <ul class="chips"><li>AWS (S3, ECS Fargate, EventBridge, RDS)</li><li>Docker</li><li>ETL Pipeline Design</li><li>Workflow Orchestration</li><li>Big Data Processing</li></ul>
         </div>
         <div class="group reveal">
           <h3>System design</h3>
@@ -215,11 +226,11 @@
         </div>
         <div class="group reveal">
           <h3>Languages</h3>
-          <ul class="chips"><li>Python</li><li>SQL (PostgreSQL)</li><li>Java</li><li>C</li><li>MIPS</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <ul class="chips"><li>Python</li><li>SQL (PostgreSQL, MySQL)</li><li>TypeScript</li><li>Java</li><li>C</li><li>MIPS</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
         </div>
         <div class="group reveal">
           <h3>ML and data</h3>
-          <ul class="chips"><li>Machine Learning</li><li>PyTorch</li><li>TensorFlow</li><li>Scikit-Learn</li><li>Data Engineering</li><li>Time Series Forecasting</li><li>Causal Inference</li><li>Simulation</li><li>Web Scraping</li></ul>
+          <ul class="chips"><li>Machine Learning</li><li>PyTorch</li><li>TensorFlow</li><li>Scikit-Learn</li><li>XGBoost</li><li>LightGBM</li><li>Data Engineering</li><li>Time Series Forecasting</li><li>Causal Inference</li><li>Simulation</li><li>Web Scraping</li></ul>
         </div>
         <div class="group reveal">
           <h3>Statistics</h3>
@@ -227,7 +238,7 @@
         </div>
         <div class="group reveal">
           <h3>Tools</h3>
-          <ul class="chips"><li>Streamlit</li><li>Dash</li><li>Tableau</li><li>AWS</li><li>GitHub</li><li>Quarto</li><li>Jupyter</li><li>Google Colab</li><li>RStudio</li><li>Positron</li><li>Excel</li><li>Claude Code</li><li>Codex</li></ul>
+          <ul class="chips"><li>Streamlit</li><li>Dash</li><li>Tableau</li><li>AWS</li><li>Docker</li><li>GitHub</li><li>GitHub Actions</li><li>FastAPI</li><li>React</li><li>Quarto</li><li>Jupyter</li><li>Google Colab</li><li>RStudio</li><li>Positron</li><li>Excel</li><li>Claude Code</li><li>Codex</li></ul>
         </div>
       </div>
 
@@ -268,6 +279,6 @@
     <ul></ul>
   </dialog>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
