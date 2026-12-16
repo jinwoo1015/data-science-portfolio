@@ -8,11 +8,20 @@ export const STOPS = [
       ['2x', 'weekly reporting productivity from automated Python pipelines and Streamlit dashboards'],
       ['20%', 'scouting efficiency gain from a predictive hitting trend dashboard'],
       ['6 hrs', 'manual data cleaning removed every week for the football staff'],
-      ['50+', 'members connected with industry through events I organized at Tamid'],
     ],
   },
   {
-    id: 'work', group: 'Experience 1 / 3', label: 'Arizona Baseball', shape: 'box',
+    id: 'work', group: 'Experience 1 / 3', label: 'UChicago CEHD', shape: 'box',
+    title: 'Research Assistant, Computer Vision and Cloud Engineering', org: 'Center for the Economics of Human Development, University of Chicago · Chicago, IL', when: 'Starting Jan 2027',
+    bullets: [
+      'Lead the technical side of a primate video project that tests whether computer vision can reliably measure early social interactions between macaque mothers and infants.',
+      'Build detection and tracking for individual mothers and infants, then computer vision analyses for complex behaviors such as grooming, play, carrying and face-to-face gazing.',
+      'Check model results against human-coded behavior data, and help a second project measure what happens in early childhood classrooms with computer vision.',
+    ],
+    skill: 'Computer vision · detection and tracking · validation against human coding · secure research data',
+  },
+  {
+    group: 'Experience 2 / 3', label: 'Arizona Baseball', shape: 'box',
     title: 'Software Developer, Analytics', org: 'Arizona Baseball Software Development Team · Tucson, AZ', when: 'Oct 2025 to May 2026',
     bullets: [
       'Built Streamlit and Plotly dashboards and automated the raw data pipelines behind them in Python, doubling weekly reporting productivity.',
@@ -22,7 +31,7 @@ export const STOPS = [
     skill: 'Python · Streamlit · Plotly · data pipelines',
   },
   {
-    group: 'Experience 2 / 3', label: 'Wildcat Football', shape: 'sphere',
+    group: 'Experience 3 / 3', label: 'Wildcat Football', shape: 'sphere',
     title: 'Data Analytics Intern', org: 'Arizona Wildcat Football, Sports Science · Tucson, AZ', when: 'Apr 2025 to May 2026',
     bullets: [
       'Automated preprocessing for athletic tracking data with Pandas and NumPy, removing 6 hours of manual cleaning each week.',
@@ -30,16 +39,6 @@ export const STOPS = [
       'Presented models in weekly staff meetings as clear visuals for strength and conditioning coaches and athletic trainers.',
     ],
     skill: 'Pandas · XGBoost · YOLOv8 · stakeholder communication',
-  },
-  {
-    group: 'Experience 3 / 3', label: 'Tamid Group', shape: 'torus',
-    title: 'Operational Manager', org: 'Tamid Group, Arizona Chapter · Tucson, AZ', when: 'Feb 2024 to May 2026',
-    bullets: [
-      'Led 6 analysts through market research and financial modeling for 2 Israeli startups, from scoping to final presentation.',
-      'Synthesized large-scale market data to find competitive advantages and forecast revenue growth with quantitative models.',
-      'Organized networking events that connected 50+ student members with industry professionals.',
-    ],
-    skill: 'Leadership · financial modeling · market research',
   },
   {
     id: 'projects', group: 'Project 1 / 5 · Cloud data engineering', label: 'F1 Pit Wall', shape: 'pipeline',

@@ -8,7 +8,7 @@ Live site: https://jinwoo1015.github.io/data-science-portfolio/
 
 - A pinned 3D story: four stacked plates (ingest, model, ship, explain) separate and reassemble as you scroll
 - Impact numbers with footnotes back to the resume
-- Experience: Arizona Baseball Software Development Team, Arizona Wildcat Football Sports Science, Tamid Group Arizona Chapter
+- Experience: Research Assistant, Computer Vision and Cloud Engineering at UChicago CEHD (starting Jan 2027), Arizona Baseball Software Development Team, Arizona Wildcat Football Sports Science
 - Projects: F1 Pit Wall, F1 Garage, College Football Retention Churn Analysis (Flight Risk), play classification from broadcast video (Hips Don't Lie), plus other analysis work
 - Tech specs, education and contact
 - Downloadable one page resume (`public/jinwoo_choi_resume.pdf`)

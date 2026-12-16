@@ -4,8 +4,8 @@ import { LAYERS, heroVis, stepVis, endVis } from './story.js'
 import { STOPS } from './stops.js'
 import { still, mobile, ext, useFonts, useTicker } from './motion.js'
 
-const [impact, baseball, football, tamid, pit, garage, churn, play, more, stack, edu] = STOPS
-const JOBS = [baseball, football, tamid]
+const [impact, research, baseball, football, pit, garage, churn, play, more, stack, edu] = STOPS
+const JOBS = [research, baseball, football]
 const RESUME = import.meta.env.BASE_URL + 'jinwoo_choi_resume.pdf'
 
 // Apple-style footnotes: every figure on the page says where it was measured.
@@ -13,7 +13,6 @@ const NOTES = [
   '2x weekly reporting productivity: Arizona Baseball Software Development Team, Oct 2025 to May 2026, from automated Python pipelines and Streamlit dashboards.',
   '20% scouting efficiency gain: predictive hitting trend dashboard, Arizona Baseball.',
   '6 hours of manual cleaning removed each week: athletic tracking data preprocessing for Arizona Wildcat Football, Sports Science.',
-  '50+ student members connected with industry professionals through networking events, Tamid Group, Arizona Chapter.',
   '16.5% better log loss than the starting-grid baseline on held-out 2026 races. F1 Pit Wall, built by a team of 4.',
   'XGBoost with SMOTE and stratified 5-fold cross-validation. Presented at SUnMaRC.',
   '69.2% accuracy on 13 plays using hip velocity alone, identifying all 5 passes. Validated leave-one-video-out across all 63 feature combinations.',
@@ -133,7 +132,7 @@ export default function Page({ Scene, fontSpecs, fontHref, look = '' }) {
         <section className="ap-sec ap-gray" id="work">
           <div className="ap-wrap">
             <h2 className="ap-h" data-r>Experience.</h2>
-            <p className="ap-sub" data-r>Three roles in Tucson, across sports analytics and startup research.</p>
+            <p className="ap-sub" data-r>Computer vision research at UChicago, built on sports analytics work in Tucson.</p>
             <div className="ap-bento">
               {JOBS.map((s, i) => (
                 <article className={`ap-tile${i === 0 ? ' big' : ''}`} key={s.label} data-r style={{ '--d': i }}>
@@ -165,7 +164,7 @@ export default function Page({ Scene, fontSpecs, fontHref, look = '' }) {
           <figure className="ap-media grow"><img src={pit.gif} alt="F1 Pit Wall dashboard: race replay and podium odds" loading="lazy" width="960" height="540" /></figure>
           <div className="ap-wrap ap-duo">
             <div data-r>
-              <b className="ap-num grad">{pit.stats[0][0]}<Sup n={5} /></b>
+              <b className="ap-num grad">{pit.stats[0][0]}<Sup n={4} /></b>
               <p>{pit.stats[0][1]}</p>
             </div>
             <div data-r style={{ '--d': 1 }}>
@@ -198,7 +197,7 @@ export default function Page({ Scene, fontSpecs, fontHref, look = '' }) {
               <p className="ap-links" data-r>{churn.links.map(([t, h]) => <Go key={t} href={h}>{t}</Go>)}</p>
             </div>
             <div className="ap-bars" data-r>
-              <h3>College football transfer portal model<Sup n={6} /></h3>
+              <h3>College football transfer portal model<Sup n={5} /></h3>
               {churn.bars.map(([n, w, v]) => (
                 <div className="ap-bar" key={n} style={{ '--w': `${w}%` }}>
                   <span>{n}</span><i /><b>{v}</b>
@@ -213,7 +212,7 @@ export default function Page({ Scene, fontSpecs, fontHref, look = '' }) {
           <div className="ap-wrap ap-center">
             <p className="ap-kick" data-r>Computer vision</p>
             <h2 className="ap-h" data-r>Play classification.</h2>
-            <b className="ap-giant grad" data-r>{play.stats[0][0]}<Sup n={7} /></b>
+            <b className="ap-giant grad" data-r>{play.stats[0][0]}<Sup n={6} /></b>
             <p className="ap-lede" data-r>{play.stats[0][1]}. {play.body}</p>
             <p className="ap-links" data-r>{play.links.map(([t, h]) => <Go key={t} href={h}>{t}</Go>)}</p>
           </div>
